@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Doctor Dashboard</h2>
+<h4 class="mt-4">Patient Details</h4>
+
+<table class="table table-bordered">
+  <tr>
+    <th>Patient Name</th>
+    <th>Email</th>
+    <th>Age</th>
+    <th>Pregnancy Week</th>
+    <th>Medical History</th>
+    <th>Action</th>
+  </tr>
+
+  {% for p in patients %}
+  <tr>
+    <td>{{ p.name }}</td>
+    <td>{{ p.email }}</td>
+    <td>{{ p.age }}</td>
+    <td>{{ p.pregnancy_week }}</td>
+    <td>{{ p.medical_history }}</td>
+    <td>
+      <a href="{{ url_for('doctor_patient', user_id=p.id) }}" class="btn btn-primary btn-sm"></a>
+        View Details
+      </a>
+    </td>
+  </tr>
+  {% else %}
+  <tr>
+    <td colspan="6" class="text-center">No patients found.</td>
+  </tr>
+  {% endfor %}
+</table>
+
+{% endblock %}

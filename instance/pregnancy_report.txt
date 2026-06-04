@@ -1,0 +1,7 @@
+Pregnancy Health Report
+Name: Aishwarya B M
+Generated: 2026-06-04 13:17:19.056454
+
+Profile: {'id': 1, 'user_id': 3, 'age': 25, 'weight': 56.0, 'due_date': '2026-12-29', 'medical_history': 'Diagnosed with hypothyroidism in 2021 and currently taking prescribed medication. No history of surgeries. Allergic to penicillin. Experienced mild gestational diabetes during a previous pregnancy. Family history of hypertension. Regular prenatal checkups are being followed.', 'emergency_contact': '9876543210'}
+
+Health Records:
